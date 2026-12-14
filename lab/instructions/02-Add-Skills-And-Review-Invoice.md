@@ -137,3 +137,4 @@ The harness will coordinate two skills. Invoice Fact Check gathers and structure
     ![Select the build tab](./assets/04.19-build-tab.png)
 
 Select **Next** to personalize, evaluate, and publish the agent.
+
