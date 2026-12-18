@@ -142,3 +142,4 @@ In this optional bonus lab, you'll use **Apps** in Copilot Studio to create a **
 1. Explore the published app and make sure everything works as it did in preview. Confirm the supplier overview loads. Open Northwind's completed request and verify its response is available outside the authoring preview.
 
 Select **Next**, then **Submit** to finish the lab.
+
